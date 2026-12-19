@@ -162,3 +162,31 @@ body div.container-fluid {
   font-weight: bold;
   pointer-events: none;
 }
+
+.service {
+  margin: 1rem 0 0.75rem;
+}
+
+.service dd {
+  margin: 0 0 0.75rem;
+}
+
+.service dd div + div {
+  margin-top: 0.25rem;
+}
+
+@media (min-width: 768px) {
+  .service {
+    display: grid;
+    grid-template-columns: calc(16.6667% + 14px) 1fr;
+    row-gap: 0.5rem;
+  }
+
+  .service dd {
+    margin: 0;
+  }
+
+  .service dd div + div {
+    margin-top: 0;
+  }
+}
